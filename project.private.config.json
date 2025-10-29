@@ -1,0 +1,28 @@
+﻿{
+    "libVersion":  "3.10.3",
+    "projectname":  "miniprogram-cloudbase-miniprogram-template",
+    "condition":  {
+
+                  },
+    "setting":  {
+                    "urlCheck":  true,
+                    "coverView":  true,
+                    "lazyloadPlaceholderEnable":  false,
+                    "skylineRenderEnable":  false,
+                    "preloadBackgroundData":  false,
+                    "autoAudits":  false,
+                    "useApiHook":  true,
+                    "useApiHostProcess":  true,
+                    "showShadowRootInWxmlPanel":  true,
+                    "useStaticServer":  false,
+                    "useLanDebug":  false,
+                    "showES6CompileOption":  false,
+                    "compileHotReLoad":  true,
+                    "checkInvalidKey":  true,
+                    "ignoreDevUnusedFiles":  true,
+                    "bigPackageSizeSupport":  false,
+                    "useIsolateContext":  true
+                },
+    "appid":  "wxb2c5ebf179115b47",
+    "appSecret":  "e5b12593c0f8542b0f8c9f5db40dfb6d"
+}

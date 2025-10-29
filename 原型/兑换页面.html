@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>兑换奖励</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+            background-color: #f7f9fc;
+            width: 390px;
+            height: 844px;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        .status-bar {
+            height: 44px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 16px;
+            font-size: 14px;
+            color: #000;
+            background: #fff;
+            flex-shrink: 0;
+        }
+        .content-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+        }
+        .bottom-nav {
+            height: 84px;
+            background-color: #fff;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border-top: 1px solid #eee;
+            flex-shrink: 0;
+        }
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #888;
+            padding: 8px;
+        }
+        .nav-item.active {
+            color: #007AFF;
+        }
+        .nav-item i {
+            font-size: 24px;
+            margin-bottom: 4px;
+        }
+        .reward-card {
+            background-color: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            margin-bottom: 16px;
+        }
+        .reward-header {
+            padding: 16px;
+            display: flex;
+            align-items: center;
+        }
+        .reward-content {
+            padding: 16px;
+        }
+        .btn-redeem {
+            background-color: #007AFF;
+            color: white;
+            border-radius: 12px;
+            padding: 12px;
+            font-weight: 600;
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .btn-redeem:active {
+            background-color: #0052CC;
+        }
+        .btn-disabled {
+            background-color: #e0e0e0;
+            color: #888;
+            border-radius: 12px;
+            padding: 12px;
+            font-weight: 600;
+            width: 100%;
+            border: none;
+            cursor: not-allowed;
+        }
+        .record-item {
+            background-color: white;
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body>
+    <!-- iOS状态栏 -->
+    <div class="status-bar">
+        <span>9:41</span>
+        <div>
+            <i class="fas fa-signal mr-2"></i>
+            <i class="fas fa-wifi mr-2"></i>
+            <i class="fas fa-battery-full"></i>
+        </div>
+    </div>
+    
+    <!-- 内容区域（可滚动） -->
+    <div class="content-container">
+        <h1 class="text-xl font-bold mb-6">奖励兑换</h1>
+        
+        <!-- 可兑换奖励 -->
+        <div class="mb-8">
+            <h2 class="text-lg font-semibold mb-4">可兑换奖励</h2>
+            
+            <!-- 初级奖励 -->
+            <div class="reward-card">
+                <div class="reward-header">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mr-4">
+                        <i class="fas fa-ticket-alt text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="font-semibold">初级奖励</div>
+                        <div class="text-sm text-gray-600">集齐7张不同主题票根</div>
+                    </div>
+                </div>
+                <div class="reward-content">
+                    <div class="flex justify-between items-center mb-4">
+                        <div class="text-sm">
+                            <span class="text-blue-600 font-bold">2/7</span> 张票根
+                        </div>
+                        <div class="text-sm">
+                            还需 <span class="font-bold">5</span> 张
+                        </div>
+                    </div>
+                    <button class="btn-redeem">立即兑换</button>
+                </div>
+            </div>
+            
+            <!-- 中级奖励 -->
+            <div class="reward-card">
+                <div class="reward-header">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600 mr-4">
+                        <i class="fas fa-gift text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="font-semibold">中级奖励</div>
+                        <div class="text-sm text-gray-600">集齐17张票根</div>
+                    </div>
+                </div>
+                <div class="reward-content">
+                    <div class="flex justify-between items-center mb-4">
+                        <div class="text-sm">
+                            <span class="text-blue-600 font-bold">14/17</span> 张票根
+                        </div>
+                        <div class="text-sm">
+                            还需 <span class="font-bold">3</span> 张
+                        </div>
+                    </div>
+                    <button class="btn-disabled">还需3张</button>
+                </div>
+            </div>
+            
+            <!-- 高级奖励 -->
+            <div class="reward-card">
+                <div class="reward-header">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center text-yellow-600 mr-4">
+                        <i class="fas fa-medal text-xl"></i>
+                    </div>
+                    <div>
+                        <div class="font-semibold">高级奖励</div>
+                        <div class="text-sm text-gray-600">集齐70张票根</div>
+                    </div>
+                </div>
+                <div class="reward-content">
+                    <div class="flex justify-between items-center mb-4">
+                        <div class="text-sm">
+                            <span class="text-blue-600 font-bold">14/70</span> 张票根
+                        </div>
+                        <div class="text-sm">
+                            还需 <span class="font-bold">56</span> 张
+                        </div>
+                    </div>
+                    <button class="btn-disabled">还需56张</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 兑换记录 -->
+        <div>
+            <h2 class="text-lg font-semibold mb-4">兑换记录</h2>
+            
+            <div class="record-item">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center text-green-600 mr-3">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div>
+                            <div class="font-medium">初级奖励兑换</div>
+                            <div class="text-sm text-gray-600">2025-09-28</div>
+                        </div>
+                    </div>
+                    <div class="text-green-600 font-medium">已领取</div>
+                </div>
+            </div>
+            
+            <div class="record-item">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mr-3">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <div class="font-medium">初级奖励兑换</div>
+                            <div class="text-sm text-gray-600">2025-08-15</div>
+                        </div>
+                    </div>
+                    <div class="text-blue-600 font-medium">已过期</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 底部导航栏 -->
+    <div class="bottom-nav">
+        <div class="nav-item">
+            <i class="fas fa-home"></i>
+            <span>首页</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-qrcode"></i>
+            <span>去打卡</span>
+        </div>
+        <div class="nav-item active">
+            <i class="fas fa-gift"></i>
+            <span>去兑换</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-user"></i>
+            <span>个人中心</span>
+        </div>
+    </div>
+    
+    <script>
+        // 底部导航交互
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('click', function() {
+                document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+                this.classList.add('active');
+                
+                // 根据点击项切换页面
+                const text = this.querySelector('span').textContent;
+                let page = '';
+                switch(text) {
+                    case '首页':
+                        page = 'home.html';
+                        break;
+                    case '去打卡':
+                        page = 'scan.html';
+                        break;
+                    case '去兑换':
+                        page = 'reward.html';
+                        break;
+                    case '个人中心':
+                        page = 'profile.html';
+                        break;
+                }
+                
+                if(page) window.location.href = page;
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<view class="page">
+  <view class="section">
+    <text class="title">礼遇兑换</text>
+    <text class="subtitle">满足条件即可领取礼遇券</text>
+  </view>
+
+  <view class="reward-list">
+    <block wx:for="{{rewards}}" wx:key="level">
+      <view class="reward-card">
+        <view class="reward-header">
+          <text class="reward-title">{{item.title}}</text>
+          <text class="reward-requirement">{{item.requirement}}</text>
+        </view>
+        <view class="reward-progress">
+          <text>{{item.current}} / {{item.total}}</text>
+          <view class="progress-bar">
+            <view class="progress-fill" style="width: {{item.current / item.total * 100}}%"></view>
+          </view>
+        </view>
+        <button class="redeem-btn" data-level="{{item.level}}" data-disabled="{{item.disabled}}" bindtap="handleRedeemTap" disabled="{{item.disabled}}">
+          {{item.disabled ? '继续收集' : '立即兑换'}}
+        </button>
+      </view>
+    </block>
+  </view>
+
+  <view class="section">
+    <text class="title">兑换记录</text>
+  </view>
+  <view class="voucher-list">
+    <block wx:for="{{vouchers}}" wx:key="id">
+      <view class="voucher-card">
+        <view class="voucher-info">
+          <text class="voucher-level">{{item.level}}</text>
+          <text class="voucher-code">{{item.code}}</text>
+        </view>
+        <view class="voucher-meta">
+          <text>{{item.issuedDate}}</text>
+          <text class="voucher-status">{{item.statusText}}</text>
+        </view>
+      </view>
+    </block>
+  </view>
+</view>

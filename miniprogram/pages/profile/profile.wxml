@@ -1,0 +1,46 @@
+<view class="page">
+  <view class="profile-card">
+    <view class="avatar">{{userName.substring(0, 1)}}</view>
+    <view class="profile-info">
+      <text class="name">{{userName}}</text>
+      <text class="uid">ID：{{userId}}</text>
+    </view>
+  </view>
+
+  <view class="stats-grid">
+    <view class="stat">
+      <text class="stat-value">{{stats.totalTickets}}</text>
+      <text class="stat-label">票根数量</text>
+    </view>
+    <view class="stat">
+      <text class="stat-value">{{stats.lines}}</text>
+      <text class="stat-label">线路数</text>
+    </view>
+    <view class="stat">
+      <text class="stat-value">{{stats.streakDays}}</text>
+      <text class="stat-label">连续打卡</text>
+    </view>
+  </view>
+
+  <view class="menu">
+    <view class="menu-item" data-action="消息" bindtap="handleMenuTap">
+      <text>消息通知</text>
+    </view>
+    <view class="menu-item" data-action="奖品" bindtap="handleMenuTap">
+      <text>我的奖品</text>
+    </view>
+    <view class="menu-item" data-action="隐私" bindtap="handleMenuTap">
+      <text>隐私设置</text>
+    </view>
+    <view class="menu-item" data-action="退出" bindtap="handleMenuTap">
+      <text>退出登录</text>
+    </view>
+  </view>
+
+  <view class="rules">
+    <text class="rules-title">活动规则</text>
+    <block wx:for="{{rules}}" wx:key="index">
+      <text class="rule-item">· {{item}}</text>
+    </block>
+  </view>
+</view>

@@ -1,0 +1,100 @@
+.page {
+  padding: 32rpx;
+  background: #f7f9fc;
+  min-height: 100vh;
+  color: #0f172a;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 12rpx 32rpx rgba(15, 23, 42, 0.08);
+  margin-bottom: 32rpx;
+}
+
+.avatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 48rpx;
+  background: #dbeafe;
+  color: #2563eb;
+  font-size: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 24rpx;
+}
+
+.name {
+  font-size: 36rpx;
+  font-weight: 600;
+}
+
+.uid {
+  color: #64748b;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+  margin-bottom: 32rpx;
+}
+
+.stat {
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 24rpx;
+  text-align: center;
+  box-shadow: 0 8rpx 24rpx rgba(15, 23, 42, 0.08);
+}
+
+.stat-value {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.stat-label {
+  color: #64748b;
+}
+
+.menu {
+  background: #fff;
+  border-radius: 32rpx;
+  padding: 16rpx 0;
+  box-shadow: 0 16rpx 40rpx rgba(15, 23, 42, 0.08);
+  margin-bottom: 32rpx;
+}
+
+.menu-item {
+  padding: 24rpx 32rpx;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 30rpx;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.rules {
+  background: #fff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 10rpx 30rpx rgba(15, 23, 42, 0.08);
+}
+
+.rules-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+
+.rule-item {
+  color: #475569;
+  display: block;
+  margin-bottom: 8rpx;
+}

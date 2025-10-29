@@ -1,0 +1,105 @@
+.page {
+  padding: 32rpx;
+  background: #f7f9fc;
+  min-height: 100vh;
+}
+
+.section {
+  margin-bottom: 24rpx;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: #475569;
+}
+
+.reward-card {
+  background: #fff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 16rpx 40rpx rgba(15, 23, 42, 0.08);
+  margin-bottom: 24rpx;
+}
+
+.reward-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.reward-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.reward-requirement {
+  color: #475569;
+}
+
+.reward-progress {
+  margin-bottom: 20rpx;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 16rpx;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #34d399, #10b981);
+}
+
+.redeem-btn {
+  border-radius: 999px;
+  background: #2563eb;
+  color: #fff;
+}
+
+.redeem-btn[disabled] {
+  background: #e2e8f0;
+  color: #94a3b8;
+}
+
+.voucher-card {
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 28rpx;
+  box-shadow: 0 8rpx 24rpx rgba(15, 23, 42, 0.08);
+  margin-bottom: 20rpx;
+}
+
+.voucher-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12rpx;
+}
+
+.voucher-level {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.voucher-code {
+  font-size: 28rpx;
+  color: #475569;
+}
+
+.voucher-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #94a3b8;
+}
+
+.voucher-status {
+  font-weight: 600;
+}

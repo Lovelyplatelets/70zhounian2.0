@@ -1,0 +1,28 @@
+{
+  "name": "cloudbase-zhounian-api",
+  "version": "1.0.0",
+  "description": "CloudBase HTTP API for 七十年主题公交活动",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint \"src/**/*.{ts}\"",
+    "clean": "rimraf dist",
+    "deploy": "npm run build"
+  },
+  "dependencies": {
+    "@cloudbase/node-sdk": "^2.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "tcb-router": "^1.1.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/uuid": "^9.0.7",
+    "@types/node": "^20.11.30",
+    "eslint": "^9.11.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.0",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.4.5"
+  }
+}

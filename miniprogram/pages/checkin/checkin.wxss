@@ -1,0 +1,166 @@
+.page {
+  padding: 32rpx;
+  background: #f7f9fc;
+  min-height: 100vh;
+}
+
+.hero {
+  margin-bottom: 32rpx;
+}
+
+.hero-title {
+  font-size: 44rpx;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.hero-desc {
+  font-size: 28rpx;
+  color: #475569;
+}
+
+.card {
+  background: #fff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 16rpx 40rpx rgba(15, 23, 42, 0.08);
+  margin-bottom: 32rpx;
+}
+
+.guidance .step {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.step-index {
+  width: 48rpx;
+  height: 48rpx;
+  line-height: 48rpx;
+  border-radius: 24rpx;
+  background: #e0f2fe;
+  color: #0ea5e9;
+  text-align: center;
+  margin-right: 16rpx;
+}
+
+.step-text {
+  color: #0f172a;
+  font-size: 28rpx;
+}
+
+.primary {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #fff;
+  border: none;
+  padding: 28rpx;
+  border-radius: 24rpx;
+  font-size: 32rpx;
+  margin-bottom: 24rpx;
+}
+
+.primary.submit {
+  margin-top: 16rpx;
+}
+
+.payload-info {
+  margin-bottom: 24rpx;
+  color: #334155;
+}
+
+.upload-card {
+  background: #fff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 12rpx 32rpx rgba(15, 23, 42, 0.08);
+}
+
+.upload-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 24rpx;
+}
+
+.placeholder {
+  border: 2rpx dashed #cbd5f5;
+  border-radius: 24rpx;
+  padding: 80rpx 24rpx;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.preview-image {
+  width: 100%;
+  border-radius: 24rpx;
+  height: 360rpx;
+}
+
+.preview-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16rpx;
+}
+
+.ghost {
+  background: transparent;
+  border: 2rpx solid #2563eb;
+  color: #2563eb;
+  border-radius: 999px;
+  padding: 8rpx 24rpx;
+}
+
+.recent .record-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24rpx 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.record-item:last-child {
+  border-bottom: none;
+}
+
+.record-line {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.record-point {
+  font-size: 26rpx;
+  color: #475569;
+}
+
+.record-status {
+  font-size: 26rpx;
+}
+
+.record-status.submitted {
+  color: #f97316;
+}
+
+.record-status.approved {
+  color: #22c55e;
+}
+
+.record-status.rejected {
+  color: #ef4444;
+}
+
+.card-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.card-link {
+  color: #2563eb;
+  font-size: 26rpx;
+}
+
+.recent-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12rpx;
+}

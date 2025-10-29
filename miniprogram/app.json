@@ -1,0 +1,49 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/checkin/checkin",
+    "pages/redeem/redeem",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#0f172a",
+    "navigationBarTitleText": "七十年主题公交",
+    "navigationBarTextStyle": "white"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "tabBar": {
+    "color": "#8c8c8c",
+    "selectedColor": "#2563eb",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "images/tabs/home.png",
+        "selectedIconPath": "images/tabs/home-active.png"
+      },
+      {
+        "pagePath": "pages/checkin/checkin",
+        "text": "去打卡",
+        "iconPath": "images/tabs/checkin.png",
+        "selectedIconPath": "images/tabs/checkin-active.png"
+      },
+      {
+        "pagePath": "pages/redeem/redeem",
+        "text": "去兑换",
+        "iconPath": "images/tabs/redeem.png",
+        "selectedIconPath": "images/tabs/redeem-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "个人中心",
+        "iconPath": "images/tabs/profile.png",
+        "selectedIconPath": "images/tabs/profile-active.png"
+      }
+    ]
+  }
+}

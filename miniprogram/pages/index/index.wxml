@@ -1,0 +1,74 @@
+<view class="page">
+  <view class="section-heading">
+    <text class="title">我的票根收集</text>
+    <text class="subtitle">已收集 {{summary.distinctLines}} 条线路</text>
+  </view>
+
+  <scroll-view class="line-tabs" scroll-x="true">
+    <view class="line-chip active">全部票根</view>
+    <block wx:for="{{lines}}" wx:key="lineId">
+      <view class="line-chip">{{item.lineName}}</view>
+    </block>
+  </scroll-view>
+
+  <view class="ticket-grid">
+    <block wx:for="{{lines}}" wx:key="lineId">
+      <view class="ticket-card">
+        <view class="ticket-thumb" style="background-color: {{item.color}}22">
+          <text class="ticket-line" style="color: {{item.color}}">{{item.lineName}}</text>
+          <text class="ticket-date">{{item.collectedDate}}</text>
+        </view>
+      </view>
+    </block>
+    <view class="ticket-card placeholder">
+      <view class="ticket-thumb placeholder-thumb">
+        <text class="placeholder-text">继续收集</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="stats-card">
+    <view class="stat-item">
+      <text class="stat-value">{{summary.distinctLines}}</text>
+      <text class="stat-label">已收集线路</text>
+    </view>
+    <view class="stat-item">
+      <text class="stat-value">{{summary.totalTickets}}</text>
+      <text class="stat-label">总票根</text>
+    </view>
+    <view class="stat-item">
+      <text class="stat-value">{{summary.streakDays}}</text>
+      <text class="stat-label">连续打卡天数</text>
+    </view>
+  </view>
+
+  <view class="progress-card">
+    <view class="progress-item">
+      <view class="progress-header">
+        <text>初级礼遇 (7张)</text>
+        <text>{{progress.basic.current}} / {{progress.basic.total}}</text>
+      </view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress.basic.current / progress.basic.total * 100}}%"></view>
+      </view>
+    </view>
+    <view class="progress-item">
+      <view class="progress-header">
+        <text>中级礼遇 (17张)</text>
+        <text>{{progress.middle.current}} / {{progress.middle.total}}</text>
+      </view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress.middle.current / progress.middle.total * 100}}%"></view>
+      </view>
+    </view>
+    <view class="progress-item">
+      <view class="progress-header">
+        <text>高级礼遇 (70张)</text>
+        <text>{{progress.advanced.current}} / {{progress.advanced.total}}</text>
+      </view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress.advanced.current / progress.advanced.total * 100}}%"></view>
+      </view>
+    </view>
+  </view>
+</view>
